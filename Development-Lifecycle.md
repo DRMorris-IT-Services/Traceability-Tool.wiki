@@ -1,0 +1,1 @@
+How we intended to develop the software and release new versions onto the market.
