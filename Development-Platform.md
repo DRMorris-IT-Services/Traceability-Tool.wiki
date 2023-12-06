@@ -1,0 +1,1 @@
+What is the platform we are going to develop the software on?
